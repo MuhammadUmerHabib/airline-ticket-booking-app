@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <!---Main Container-->
+    <div class="container">
+        <!---form-->
+        <form action="" method="get">
+            <!---heading-->
+            <div class="text">
+                <h3>1 Booking Your Ticket</h3>
+            </div>
+            <!---Name-->
+            <div class="box">
+                <div class="label-input">
+                    <label for="name">Full Name</label>
+                    <input type="text" name="" id="name" required>
+                </div>
+                <!---Age-->
+                <div class="label-input-2">
+                    <label for="age">Age</label>
+                    <input type="number" name="" id="age" required>
+                </div>
+            </div>
+            <!---Departure Dropdown-->
+            <div class="dropdown">
+                <select name="" id="departure">
+                    <option value="select" disabled selected>Departure</option>
+                    <option value="khi">KHI</option>
+                    <option value="lhe">LHE</option>
+                    <option value="isb">ISB</option>
+                </select>
+                <!---Arrival Dropdown-->
+                <select name="" id="arrival">
+                    <option value="select" disabled selected>Arrival</option>
+                    <option value="khi">KHI</option>
+                    <option value="lhe">LHE</option>
+                    <option value="isb">ISB</option>
+                </select>
+                <!---Profession Dropdown-->
+                <select name="" id="profession">
+                    <option value="select" disabled selected>Profession</option>
+                    <option value="student">Student</option>
+                    <option value="company">Company</option>
+                    <option value="other">other</option>
+                </select>
+            </div>
+            <!---Submit Button-->
+            <div class="button">
+                <p type="button" onclick="submit()">Submit</p>
+            </div>
+        </form>
+        <!---Ticket Print-->
+        <div class="ticket-print">
+            <div class="text">
+                <h3>1 Booking Your Ticket</h3>
+            </div>
+            <div class="passenger-details">
+                <div class="passenger-info">
+                    <p>Full Name:</p>
+                    <p class="passenger-ouput" id="passenger_name"></p>
+                </div>
+                <div class="passenger-info">
+                    <p>Age:</p>
+                    <p class="passenger-ouput" id="passenger_age"></p>
+                </div>
+                <div class="passenger-info">
+                    <p>Departure:</p>
+                    <p class="passenger-ouput" id="passenger_departure"></p>
+                </div>
+                <div class="passenger-info">
+                    <p>Arrival:</p>
+                    <p class="passenger-ouput" id="passenger_arrival"></p>
+                </div>
+                <div class="passenger-info">
+                    <p>Profession:</p>
+                    <p class="passenger-ouput" id="passenger_profession"></p>
+                </div>
+                <div class="passenger-info">
+                    <p>Price</p>
+                    <p class="passenger-ouput" id="passenger_final_price"></p>
+                </div>
+
+
+            </div>
+        </div>
+
+    </div>
+
+
+    <script src="./js/main.js"></script>
+</body>
+
+</html>

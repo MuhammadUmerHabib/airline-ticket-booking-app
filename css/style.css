@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e0dbdb;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    width: 400px;
+    height: 250px;
+    background: #fff;
+    border: 5px solid #3a68ac;
+    border-radius: 10px;
+}
+
+.text {
+    width: 100%;
+    height: 30px;
+    background: #3a68ac;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+    width: 100%;
+    height: 90px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.label-input {
+    width: 220px;
+}
+
+input {
+    margin: 10px 0 0 0;
+    padding: 5px 5px 5px 5px;
+}
+
+input:focus {
+    border: 2px solid #3a68ac;
+    border-radius: 5px;
+}
+
+.label-input input {
+    width: 90%;
+    height: 25px;
+    border: 2px solid #3a68ac;
+    border-radius: 5px;
+}
+
+.label-input-2 input {
+    width: 90%;
+    height: 25px;
+    border: 2px solid #3a68ac;
+    border-radius: 5px;
+}
+
+.label-input-2 {
+    width: 150px;
+}
+
+.dropdown {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+select {
+    width: 120px;
+    height: 30px;
+    border: 2px solid #3a68ac;
+    border-radius: 5px;
+}
+
+.button {
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0 0 0;
+}
+.button p {
+    width: 80%;
+    height: 40px;
+    background: #3a68ac;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    color: #fff;
+    font-weight: 540;
+    cursor: pointer;
+    border: 2px solid #3a68ac;
+    border-radius: 5px;
+}
+
+.ticket-print {
+    width: 400px;
+    height: 250px;
+    background: #fff;
+    border: 5px solid #3a68ac;
+    border-radius: 10px;
+    margin: 30px 0 0 0;
+    
+}
+
+.passenger-details {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.passenger-info {
+    width: 100%;
+    height: 30px;
+    margin: 5px 20px 0 30px;
+}
+
+.passenger-info {
+    width: 100%;
+    height: 30px;
+    margin: 5px 20px 0 30px;
+    display: flex;
+}
+.passenger-info p {
+    width: 100px;
+    height: 30px;
+    display: flex;
+}
+
+
+
